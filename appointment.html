@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book an appointment with Rakesh Reddy & Associates - Chartered Accountants. Schedule a free consultation for GST, Income Tax, Audit services.">
+  <meta name="keywords" content="Book CA consultation, appointment CA Hyderabad, free tax consultation">
+  <title>Book Appointment | Rakesh Reddy & Associates - Chartered Accountants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo"><div class="logo-icon">RR</div><div class="logo-text"><h3>Rakesh Reddy</h3><span>& Associates</span></div></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a href="appointment.html" class="active">Book Now</a>
+      </div>
+      <div class="nav-cta"><a href="tel:+919912917886" class="nav-phone"><i class="fas fa-phone"></i> +91 99129 17886</a><a href="appointment.html" class="btn btn-primary btn-sm">Free Consultation</a></div>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <section class="page-banner">
+    <h1>Book an Appointment</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Appointment</span></div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="appointment-grid">
+        <!-- LEFT INFO -->
+        <div class="appointment-info fade-left">
+          <h3>Schedule Your Free Consultation</h3>
+          <p>Take the first step toward financial clarity. Book a free 30-minute consultation with our expert Chartered Accountants and get personalized advice for your needs.</p>
+          
+          <div class="info-item">
+            <div class="icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong style="color:var(--white);">Working Hours</strong>
+              <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;">Mon-Sat: 9:30 AM - 6:30 PM</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fas fa-video"></i></div>
+            <div>
+              <strong style="color:var(--white);">Virtual Meetings</strong>
+              <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;">Google Meet / Zoom available</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong style="color:var(--white);">Office Visit</strong>
+              <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;">S.R Residency, Khushal Nagar, Siddipet</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <strong style="color:var(--white);">Quick Contact</strong>
+              <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;">+91 99129 17886</p>
+            </div>
+          </div>
+
+          <div style="margin-top:28px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.1);">
+            <h4 style="color:var(--white);margin-bottom:14px;font-size:1rem;">What to Expect:</h4>
+            <ul style="color:rgba(255,255,255,0.7);font-size:0.88rem;line-height:2;">
+              <li><i class="fas fa-check" style="color:var(--accent);margin-right:8px;"></i> Free 30-minute initial consultation</li>
+              <li><i class="fas fa-check" style="color:var(--accent);margin-right:8px;"></i> Expert analysis of your requirements</li>
+              <li><i class="fas fa-check" style="color:var(--accent);margin-right:8px;"></i> Customized service recommendation</li>
+              <li><i class="fas fa-check" style="color:var(--accent);margin-right:8px;"></i> Transparent pricing discussion</li>
+              <li><i class="fas fa-check" style="color:var(--accent);margin-right:8px;"></i> No obligation — completely free</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- BOOKING FORM -->
+        <div class="form-card fade-right">
+          <h3>Fill in Your Details</h3>
+          <form id="appointmentForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptName">Full Name *</label>
+                <input type="text" id="apptName" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="apptEmail">Email Address *</label>
+                <input type="email" id="apptEmail" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptPhone">Phone Number *</label>
+                <input type="tel" id="apptPhone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+              <div class="form-group">
+                <label for="apptType">Client Type</label>
+                <select id="apptType">
+                  <option value="">Select type</option>
+                  <option>Individual / Salaried</option>
+                  <option>Freelancer / Self-Employed</option>
+                  <option>Startup</option>
+                  <option>Small Business / SME</option>
+                  <option>Partnership Firm</option>
+                  <option>Private Limited Company</option>
+                  <option>LLP</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="apptService">Service Required *</label>
+              <select id="apptService" required>
+                <option value="">Select a service</option>
+                <option>GST Registration & Filing</option>
+                <option>Income Tax Filing & Planning</option>
+                <option>Company / LLP Registration</option>
+                <option>Audit & Assurance</option>
+                <option>Accounting & Bookkeeping</option>
+                <option>Business Consulting</option>
+                <option>Tax Notice / Assessment</option>
+                <option>Other / General Consultation</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptDate">Preferred Date *</label>
+                <input type="date" id="apptDate" required>
+              </div>
+              <div class="form-group">
+                <label for="apptTime">Preferred Time *</label>
+                <select id="apptTime" required>
+                  <option value="">Select time slot</option>
+                  <option>9:30 AM - 10:30 AM</option>
+                  <option>10:30 AM - 11:30 AM</option>
+                  <option>11:30 AM - 12:30 PM</option>
+                  <option>2:00 PM - 3:00 PM</option>
+                  <option>3:00 PM - 4:00 PM</option>
+                  <option>4:00 PM - 5:00 PM</option>
+                  <option>5:00 PM - 6:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="apptMode">Meeting Mode</label>
+              <select id="apptMode">
+                <option>Office Visit (Hyderabad)</option>
+                <option>Video Call (Google Meet / Zoom)</option>
+                <option>Phone Call</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="apptNotes">Additional Notes</label>
+              <textarea id="apptNotes" placeholder="Brief description of your requirements..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+              <i class="fas fa-calendar-check"></i> Book My Appointment
+            </button>
+            <p style="text-align:center;font-size:0.8rem;color:var(--gray);margin-top:12px;">
+              <i class="fas fa-lock"></i> Your information is secure and will never be shared.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container fade-up">
+      <h2>Prefer to Talk Directly?</h2>
+      <p>Our team is available Monday through Saturday. Call us or reach out on WhatsApp for instant assistance.</p>
+      <div class="cta-buttons">
+        <a href="tel:+919912917886" class="btn btn-primary btn-lg"><i class="fas fa-phone"></i> Call +91 99129 17886</a>
+        <a href="https://wa.me/919912917886" class="btn btn-secondary btn-lg" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about"><div class="logo"><div class="logo-icon">RR</div><span>Rakesh Reddy & Associates</span></div><p>A leading Chartered Accountancy firm in Hyderabad providing expert tax, audit, and financial advisory services.</p><div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+        <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li><li><a href="pricing.html"><i class="fas fa-chevron-right"></i> Pricing</a></li><li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div>
+        <div><h4>Our Services</h4><ul class="footer-links"><li><a href="services.html"><i class="fas fa-chevron-right"></i> GST Filing</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Income Tax</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Company Registration</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Audit & Assurance</a></li></ul></div>
+        <div><h4>Contact Info</h4><ul class="footer-links"><li><i class="fas fa-map-marker-alt" style="color:var(--accent);margin-right:8px;"></i> Ground Floor, Khusal Nagar, Siddipet</li><li><a href="tel:+919912917886"><i class="fas fa-phone" style="color:var(--accent);margin-right:8px;"></i> +91 99129 17886</a></li><li><a href="mailto:info@rakeshreddy.ca"><i class="fas fa-envelope" style="color:var(--accent);margin-right:8px;"></i> info@rakeshreddy.ca</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Rakesh Reddy & Associates. All Rights Reserved. || Powered by Sahasra Infotech Solutions Private Limited</p><p>Designed with <i class="fas fa-heart" style="color:var(--accent);"></i></p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919912917886" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  <script src="js/main.js"></script>
+</body>
+</html>
